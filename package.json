@@ -1,0 +1,9 @@
+{
+  "name": "final-project",
+  "private": true,
+  "scripts": {
+    "postinstall": "npm install --prefix backend",
+    "seed": "npm run seed --prefix backend",
+    "start": "npm start --prefix backend"
+  }
+}

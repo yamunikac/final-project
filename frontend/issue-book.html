@@ -1,0 +1,55 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Issue Book | Library Management</title>
+    <link rel="stylesheet" href="css/style.css" />
+  </head>
+  <body>
+    <div class="app-shell">
+      <aside class="sidebar">
+        <div class="brand">
+          <img src="assets/logo.svg" alt="Library logo" />
+          <h2>Library</h2>
+        </div>
+        <nav>
+          <a href="dashboard.html">Dashboard</a>
+          <a href="books.html">Books</a>
+          <a href="add-book.html">Add Book</a>
+          <a class="active" href="issue-book.html">Issue Book</a>
+          <a href="issued-books.html">Issued Books</a>
+        </nav>
+      </aside>
+      <main class="content">
+        <header class="topbar">
+          <h1>Issue Book</h1>
+        </header>
+        <section class="panel">
+          <form id="issue-form" class="form-grid">
+            <label>
+              Student Name
+              <input id="studentName" name="studentName" required />
+            </label>
+            <label>
+              Student ID
+              <input id="studentId" name="studentId" required />
+            </label>
+            <label>
+              Select Book
+              <select id="bookSelect" name="bookId" required></select>
+            </label>
+            <label>
+              Issue Date
+              <input id="issueDate" name="issueDate" type="date" />
+            </label>
+            <div class="form-actions">
+              <button class="btn btn-primary" type="submit">Issue Book</button>
+            </div>
+          </form>
+        </section>
+      </main>
+    </div>
+    <script src="js/app.js"></script>
+  </body>
+</html>
